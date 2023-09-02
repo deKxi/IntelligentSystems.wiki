@@ -6,3 +6,4 @@ Welcome to the IntelligentSystems wiki!
 
 * [Task Report 1.pdf](https://github.com/deKxi/IntelligentSystems/files/12379229/Task.Report.1.pdf)
 * [Task Report 2.pdf](https://github.com/deKxi/IntelligentSystems/files/12445487/Task.Report.2.pdf)
+* [Task Report 3.pdf](https://github.com/deKxi/IntelligentSystems/files/12503522/Task.Report.3.pdf)
